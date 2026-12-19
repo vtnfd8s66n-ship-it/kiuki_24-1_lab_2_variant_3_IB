@@ -53,3 +53,8 @@ main {
     line-height: 70px;
     font-weight: bold;
 }
+
+.custom-list li::marker {
+    content: "◆ ";
+    color: darkblue;
+}
