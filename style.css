@@ -58,3 +58,27 @@ main {
     content: "◆ ";
     color: darkblue;
 }
+
+.flex-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: fit-content;
+    padding: 8px;
+}
+
+.flex-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.flex-item {
+    width: 65px;
+    height: 65px;
+    background-color: #000066;
+}
+
+.flex-item.tall {
+    height: 130px;
+}
