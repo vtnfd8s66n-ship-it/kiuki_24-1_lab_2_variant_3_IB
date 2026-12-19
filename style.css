@@ -20,3 +20,36 @@ main {
     padding: 20px;
     border: 1px solid #ccc;
 }
+
+.description {
+    font-style: italic;
+    color: #555555;
+}
+
+.demo-section {
+    background-color: white;
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    display: flow-root;
+}
+
+.position-block {
+    position: relative;
+    left: 20px;
+    top: 5px;
+    width: 250px;
+    padding: 15px;
+    background-color: lightblue;
+}
+
+.float-block {
+    float: left;
+    width: 100px;
+    height: 70px;
+    margin-right: 20px;
+    background-color: lightgreen;
+    text-align: center;
+    line-height: 70px;
+    font-weight: bold;
+}
